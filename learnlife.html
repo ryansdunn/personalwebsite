@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryan Dunn — Learnlife Application</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Delius+Swash+Caps&family=Fredericka+the+Great&family=Rubik+Puddles&display=swap" rel="stylesheet">
+
+    <!-- Styles and Scripts -->
+    <link rel="stylesheet" href="./home.css">
+    <script src="home.js" defer></script>
+
+    <style>
+        /* ── Learnlife page-specific styles ── */
+        .learnlife-hero {
+            text-align: center;
+            padding: 2.5rem 1.5rem 1rem;
+        }
+
+        .learnlife-hero h1 {
+            font-size: 2.4rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .learnlife-subtitle {
+            font-size: 1.1rem;
+            color: #555;
+            font-style: italic;
+            margin-bottom: 0;
+        }
+
+        .learnlife-divider {
+            border: none;
+            border-top: 3px dotted black;
+            max-width: 500px;
+            margin: 1.6rem auto;
+        }
+
+        /* Video wrapper — portrait 9:16 for YouTube Short */
+        .video-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 1.5rem 2rem;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 360px;
+            aspect-ratio: 9 / 16;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Lyrics section */
+        .lyrics-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0 1.5rem 1rem;
+        }
+
+        .lyrics-card {
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+            padding: 2rem 2.5rem;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .lyrics-card h2 {
+            font-size: 1.4rem;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.02em;
+        }
+
+        .lyrics-card p {
+            font-size: 1.05rem;
+            line-height: 2;
+            color: #333;
+            margin: 0 0 1.2rem 0;
+            font-style: italic;
+            text-align: left;
+        }
+
+        .lyrics-card p:last-child {
+            margin-bottom: 0;
+        }
+
+        .lyrics-divider {
+            border: none;
+            border-top: 2px dotted #ccc;
+            width: 60px;
+            margin: 1.2rem auto;
+        }
+
+        /* About blurb */
+        .learnlife-about {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 1.5rem 1.5rem 3rem;
+            text-align: center;
+        }
+
+        .learnlife-about h2 {
+            font-size: 1.6rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .learnlife-about p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .learnlife-badge {
+            display: inline-block;
+            background: #e0f4f8;
+            border: 1.5px solid #90cad8;
+            color: #2a7a9a;
+            border-radius: 20px;
+            padding: 6px 18px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div class="app">
+
+            <!-- Nav -->
+            <nav class="_navbar_1jf6d_1">
+                <div class="_logo_1jf6d_10">Ryan S Dunn</div>
+                <button class="_menuToggle_1jf6d_23">☰</button>
+                <ul class="_navLinks_1jf6d_32">
+                    <li><a href="./home.html">Home</a></li>
+                    <li><a href="./about-me.html">About Me</a></li>
+                </ul>
+            </nav>
+
+            <main class="content">
+
+                <!-- Hero heading -->
+                <div class="learnlife-hero">
+                    <h1>Learnlife Application</h1>
+                    <p class="learnlife-subtitle">Secondary Teacher — Mathematics, Computer Science &amp; Business · Barcelona</p>
+                </div>
+
+                <hr class="learnlife-divider">
+
+                <!-- YouTube Video -->
+                <section class="video-section">
+                    <div class="video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/drhlI0btu0o"
+                            title="Ryan Dunn — Learnlife Application Video"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </section>
+
+                <!-- About blurb -->
+                <section class="learnlife-about">
+                    <h2>Hello, Learnlife 👋</h2>
+                    <p>
+                        My name is Ryan Dunn. I grew up moving between very different learning environments (a Montessori school,
+                        New York public schools, a year studying in Almuñécar, Spain, and periods of homeschooling) before
+                        completing my degree at Carleton College. That journey taught me, firsthand, that genuine learning
+                        emerges from curiosity and relationship, not from compliance.
+                    </p>
+                    <p>
+                        I am applying to teach at Learnlife, with a particular interest in the Mathematics, Computer Science,
+                        and Business role, though I am open to other positions where my background might be a good fit.
+                        I bring experience in software development, mathematics, music and theater education, and a deep
+                        commitment to meeting students where they are.
+                    </p>
+                    <p>
+                        The short video above is my 1-minute introduction. Thank you for watching. I hope it gives you a
+                        sense of who I am, a piece of joy (maybe even a laugh), and an understanding of why this
+                        opportunity excites me.
+                    </p>
+                </section>
+
+                <!-- Lyrics -->
+                <section class="lyrics-section">
+                    <div class="lyrics-card">
+                        <h2>🎵 Lyrics</h2>
+                        <hr class="lyrics-divider">
+                        <p>Life doesn't start with college,<br>
+It starts the moment you're born.<br>
+Full of curiosity and so full of play, ready to explore.</p>
+
+                        <p>Too often we teach kids to see<br>
+Learning as a chore, something you need.<br>
+But I believe learning is a part of our very being<br>
+It's not a chore…</p>
+
+                        <p>It's what keeps us going,<br>
+Keeps us exploring,<br>
+Connects us together through every story.<br>
+And as we grow we learn all we don't know,<br>
+But we'll be here for that journey.</p>
+
+                        <p>And I've had the time of my life<br>
+Applying to Learnlife,<br>
+And I swear this is true<br>
+I'd love to work with you.</p>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- Footer -->
+            <footer class="_footer_190cs_1">
+                <div class="_container_190cs_14">
+                    <a href="https://www.linkedin.com/in/ryan-dunn-a8319a22a" target="_blank" rel="noopener noreferrer" class="_link_190cs_21">LinkedIn</a>
+                    <a href="https://github.com/ryansdunn" target="_blank" rel="noopener noreferrer" class="_link_190cs_21">GitHub</a>
+                    <a href="./documents/GeneralResumeFeb52025.pdf" target="_blank" rel="noopener noreferrer" class="_link_190cs_21">Resume</a>
+                    <a href="https://www.youtube.com/@ryansdunnmusic" target="_blank" rel="noopener noreferrer" class="_link_190cs_21">YouTube</a>
+                    <a href="https://soundcloud.com/ryan-dunn-446811128" target="_blank" rel="noopener noreferrer" class="_link_190cs_21">SoundCloud</a>
+                    <a href="https://ryansdunn.bandcamp.com/album/guideless" target="_blank" rel="noopener noreferrer" class="_link_190cs_21">Bandcamp</a>
+                </div>
+                <p class="_copyright_190cs_32">© 2025 Ryan Dunn. All rights reserved.</p>
+            </footer>
+
+        </div>
+    </div>
+</body>
+</html>
